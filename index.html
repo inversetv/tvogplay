@@ -1347,6 +1347,117 @@ body[data-view="presenters"] .nav-back{display:inline-flex}
   .joyn-season-btn svg,.lang-caret,.joyn-season-menu,.lang-menu,.joyn-season-menu button,.lang-menu button{animation:none!important;transition:none!important}
   .joyn-season-menu button:hover,.lang-menu button:hover,.joyn-season-menu button:active,.lang-menu button:active{transform:none}
 }
+
+/* Mobile: logo do drawer = logo do cabeçalho + layout/fontes/espaçamentos padronizados (PC intacto) */
+@media (max-width:760px){
+  :root{--m-gutter:16px;--m-section:28px;--m-gap:14px;--m-radius:16px}
+  body{font-size:15px;line-height:1.5}
+  /* Logos: mesma imagem, largura e altura travadas nas duas (720x195 -> 103.4x28) */
+  .nav-in{min-height:60px;padding:0 var(--m-gutter)}
+  .nav-brand{padding:0;margin:0 auto;flex:0 0 auto;line-height:0}
+  .brand-logo,.nav-drawer-logo-img{display:block;box-sizing:content-box;flex:0 0 auto;
+    width:103.4px!important;min-width:103.4px!important;max-width:103.4px!important;
+    height:28px!important;min-height:28px!important;max-height:28px!important;
+    margin:0!important;padding:0!important;object-fit:contain;transform:none;opacity:1;filter:none}
+  .nav-links{padding:0 var(--m-gutter) calc(18px + env(safe-area-inset-bottom,0px)) max(var(--m-gutter),env(safe-area-inset-left,0px))}
+  .nav-drawer-head{height:60px;min-height:60px;padding:0;margin-bottom:16px}
+  .nav-links .nav-link{min-height:50px;padding:11px 14px;font-size:16px;line-height:1.25}
+  /* Home */
+  .hero{margin:12px var(--m-gutter) 0;border-radius:20px;min-height:60svh}
+  .hero-in{padding:0 20px 24px}
+  .hero-meta{font-size:13px;margin:0 0 8px;line-height:1.4}
+  .hero h1{font-size:32px;line-height:1.05}
+  .hero-sub{font-size:15px;line-height:1.5;margin-top:10px}
+  .hero-cta{min-height:48px;padding:12px 22px;font-size:16px;margin-top:16px;border-radius:10px}
+  .seasons{padding:var(--m-section) var(--m-gutter) 36px}
+  .seasons h2{font-size:22px;line-height:1.2;margin:0 0 14px}
+  .wrap{gap:var(--m-gap)}
+  .season-card{aspect-ratio:16/9.6;border-radius:var(--m-radius)}
+  .sc-body{left:16px;right:16px;bottom:16px;gap:6px}
+  .sc-title{font-size:25px;line-height:1.1}
+  .sc-meta{font-size:13px;line-height:1.4;margin-top:2px}
+  .sc-go{min-height:42px;padding:10px 16px;font-size:14px;border-radius:9px}
+  .home-banners{gap:var(--m-gap);padding:0 var(--m-gutter) 40px}
+  .home-banner{aspect-ratio:4/3.2;border-radius:18px}
+  .hb-body{padding:20px;gap:8px}
+  .hb-title{font-size:27px;line-height:1.1}
+  .hb-text{font-size:14px;line-height:1.45}
+  .hb-go{min-height:42px;padding:11px 18px;font-size:14px;border-radius:9px}
+  /* Temporada / episódio */
+  .page-back-row{padding:16px var(--m-gutter) 0}
+  .page-back{min-height:43px;padding:10px 16px;font-size:14px}
+  .top{padding:18px var(--m-gutter) 6px;gap:8px}
+  .logo{width:138px}
+  .top h1{font-size:31px;line-height:1.1}
+  .top-ep{font-size:15px;line-height:1.4}
+  .layout{padding:12px var(--m-gutter) 40px;gap:18px}
+  .stage{border-radius:var(--m-radius)}
+  .lower{padding:18px 0 4px}
+  .lower h2{font-size:22px;line-height:1.2}
+  .now-syn{font-size:14.5px;line-height:1.52}
+  .hint{font-size:13px;line-height:1.48}
+  .controls{gap:10px}
+  .btn{min-height:47px;padding:0 18px;font-size:15px;border-radius:9px}
+  .joyn-tabs{gap:26px;margin:18px 0 14px}
+  .joyn-tabs button,.joyn-tabs span{font-size:16px;padding-bottom:11px}
+  .joyn-season{margin-bottom:12px}
+  .joyn-season-btn{font-size:17px;min-height:45px;padding:9px 2px}
+  .joyn-season-menu button{padding:14px;font-size:16px}
+  .list{gap:12px;padding:2px 2px 14px}
+  .ep{border-radius:14px;padding:14px}
+  .ep-title{font-size:14.5px;line-height:1.3}
+  .clips-grid{gap:18px 12px}
+  .clip-title{font-size:13.5px;line-height:1.35}
+  .clip-meta{font-size:12.5px;line-height:1.4}
+  .clip-play{width:43px;height:43px}
+  .tab-details h3{font-size:23px;line-height:1.2}
+  .tab-details p{font-size:15px;line-height:1.56}
+  .details-list dt{font-size:12.5px}
+  .details-list dd{font-size:14.5px;line-height:1.45}
+  /* Coaches / Winners / Presenters */
+  .info-view{padding:18px var(--m-gutter) 40px}
+  .info-head h1{font-size:30px;line-height:1.1}
+  .info-sub{font-size:15px;line-height:1.5;margin:8px 0 20px}
+  .info-grid{gap:var(--m-gap)}
+  .info-card{border-radius:var(--m-radius)}
+  .info-card>*{margin-left:16px;margin-right:16px}
+  .coach-list li,#view-presenters .coach-list li{font-size:16px;line-height:1.3}
+  .winner-name{font-size:23px;line-height:1.15}
+  .winner-hero{border-radius:var(--m-radius);margin-bottom:18px}
+  .winner-hero-text{padding:48px 18px 18px}
+  .winner-hero-text h1{font-size:30px;line-height:1.1}
+  .winner-fact{font-size:15px;line-height:1.5}
+  .fact-grid{gap:10px}
+  .fact{padding:14px;border-radius:12px}
+  .fact strong{font-size:15px}
+  .traj{margin:14px 16px 16px}
+  .traj-row{min-height:60px;padding:8px;gap:10px}
+  .traj-thumb,.traj-page .traj-thumb{flex-basis:96px}
+  .traj-title{font-size:14px;line-height:1.35}
+  .traj-page .traj-title{font-size:14.5px}
+  .coach-who,.coach-season-info{margin-left:16px;margin-right:16px;font-size:14.5px;line-height:1.45}
+  .hosts-sec{margin:26px 0 12px;font-size:22px;line-height:1.2}
+  .hosts-all{margin-top:26px}
+  .hosts-seasons{gap:12px}
+  .hosts-hero{border-radius:var(--m-radius);margin-bottom:18px}
+  .hosts-hero-text{padding:48px 18px 18px}
+  .hosts-hero-text h1{font-size:30px;line-height:1.1}
+  .hosts-hero-text p{font-size:14px;line-height:1.5}
+  .host-card .winner-name,.host-card .coach-season-info{margin-left:16px;margin-right:16px}
+  .host-season .coach-list{margin:0 16px}
+  /* Rodapé / idioma */
+  .foot{padding:24px 0 calc(24px + env(safe-area-inset-bottom,0px))}
+  .foot-in{padding-left:var(--m-gutter);padding-right:var(--m-gutter)}
+  .foot-text{font-size:12.5px;line-height:1.5}
+  .lang-current{min-height:48px;font-size:16px}
+  .lang-menu button{padding:16px 18px;font-size:17px}
+}
+@media (max-width:400px){
+  .hero h1{font-size:30px}
+  .hb-title{font-size:24px}
+  .top h1{font-size:29px}
+  .info-head h1,.winner-hero-text h1,.hosts-hero-text h1{font-size:28px}
+}
 </style>
 </head>
 <body data-view="home">
