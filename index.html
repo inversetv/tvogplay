@@ -1122,6 +1122,29 @@ body[data-view="presenters"] .nav-back{display:inline-flex}
   .nav-links{width:76px;padding-left:4px;padding-right:4px}
   .nav-link{font-size:11px;min-height:60px}
 }
+
+/* Mobile: barra lateral no estilo Marley's and Inverse (cores/logo TVOG; PC intacto) */
+@media (max-width:760px){
+  body{padding-left:112px}
+  .nav-links{top:60px;width:112px;gap:2px;
+    padding:12px 12px calc(12px + env(safe-area-inset-bottom,0px)) max(12px,env(safe-area-inset-left,0px));
+    background:linear-gradient(180deg,rgba(2,20,18,.99),rgba(1,10,13,.99));
+    border-right:1px solid rgba(255,255,255,.1);
+    box-shadow:18px 0 36px -28px rgba(0,0,0,.9);
+    scrollbar-width:thin;overscroll-behavior:contain}
+  .nav-link{position:relative;justify-content:flex-start;text-align:left;
+    min-height:46px;padding:8px 12px;gap:12px;border-radius:12px;
+    color:#aebac2;font-size:13.5px;font-weight:600;line-height:1.25}
+  .nav-link:hover{color:#fff;background:rgba(255,255,255,.08)}
+  .nav-link[aria-current="page"]{color:#fff;background:rgba(31,182,166,.16)}
+  .nav-link[aria-current="page"]::after{left:0;right:auto;top:10px;bottom:10px;width:3px;height:auto;border-radius:3px;background:#1fb6a6}
+  .nav-link:focus-visible{outline:2px solid #1fb6a6;outline-offset:2px}
+}
+@media (max-width:400px){
+  body{padding-left:96px}
+  .nav-links{width:96px;padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:8px}
+  .nav-link{min-height:44px;padding:8px 10px;font-size:12.5px}
+}
 </style>
 </head>
 <body data-view="home">
