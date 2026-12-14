@@ -1561,6 +1561,27 @@ body[data-view="presenters"] .nav-back{display:inline-flex}
     mask-image:none;
   }
 }
+
+/* Banners home: espaçamento igual título/subtítulo/botão (PC e mobile);
+   no mobile, gradiente de baixo para cima como hero/seasons */
+.hb-body{gap:0}
+.hb-title{margin:0 0 12px;line-height:1}
+.hb-text{margin:0 0 12px;line-height:1.45}
+.hb-go{margin:0}
+@media (max-width:760px){
+  .hb-title{margin-bottom:10px}
+  .hb-text{margin-bottom:10px}
+  .home-banner:nth-child(1) .hb-shade{background:linear-gradient(to top,rgba(42,16,48,1) 0%,rgba(42,16,48,.92) 30%,rgba(42,16,48,.52) 56%,rgba(42,16,48,.12) 80%,rgba(42,16,48,0) 100%)}
+  .home-banner:nth-child(2) .hb-shade{background:linear-gradient(to top,rgba(43,7,16,1) 0%,rgba(43,7,16,.92) 30%,rgba(43,7,16,.52) 56%,rgba(43,7,16,.12) 80%,rgba(43,7,16,0) 100%)}
+  .home-banner:nth-child(3) .hb-shade{background:linear-gradient(to top,rgba(7,24,43,1) 0%,rgba(7,24,43,.92) 30%,rgba(7,24,43,.52) 56%,rgba(7,24,43,.12) 80%,rgba(7,24,43,0) 100%)}
+  .home-banner::after{background:linear-gradient(to top,rgba(3,10,16,.45) 0%,rgba(3,10,16,0) 62%)}
+}
+/* Banners home: Discover mais afastado dos textos (PC e mobile);
+   no mobile os textos sobem e o Discover fica onde está (ancorado embaixo) */
+.hb-text{margin-bottom:26px}
+@media (max-width:760px){
+  .hb-text{margin-bottom:32px}
+}
 </style>
 </head>
 <body data-view="home">
