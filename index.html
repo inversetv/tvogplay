@@ -1582,6 +1582,17 @@ body[data-view="presenters"] .nav-back{display:inline-flex}
 @media (max-width:760px){
   .hb-text{margin-bottom:32px}
 }
+/* Mobile: imagens Winners e Presenters centralizadas (Coaches normal, PC intacto) */
+@media (max-width:760px){
+  .home-banner:nth-child(2) .hb-img{background-size:cover;background-position:88% 18%;-webkit-mask-image:none;mask-image:none}
+  .home-banner:nth-child(3) .hb-img{background-size:auto 112%;background-position:58% 12%;background-repeat:no-repeat;-webkit-mask-image:none;mask-image:none}
+}
+/* Mobile: Seasons mais perto do card; respiros iguais hero->Seasons e Season 3->Coaches (PC intacto) */
+@media (max-width:760px){
+  .seasons{padding-top:20px;padding-bottom:20px}
+  .seasons h2{margin-bottom:-4px}
+  .home-banners{padding-top:0}
+}
 </style>
 </head>
 <body data-view="home">
