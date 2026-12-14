@@ -1504,6 +1504,63 @@ body[data-view="presenters"] .nav-back{display:inline-flex}
   .home-banner:nth-child(2) .hb-img{background-size:cover;background-position:20% 20%;-webkit-mask-image:none;mask-image:none}
 }
 
+/* Presenters banner: duo inteiro visível, sem borda dura (PC e mobile) */
+.home-banner:nth-child(3) .hb-img{background-size:auto 118%;background-position:96% 12%;-webkit-mask-image:linear-gradient(90deg,transparent 28%,rgba(0,0,0,.55) 46%,#000 62%,#000 100%);mask-image:linear-gradient(90deg,transparent 28%,rgba(0,0,0,.55) 46%,#000 62%,#000 100%)}
+.home-banner:nth-child(3) .hb-shade{background:linear-gradient(90deg,rgba(7,24,43,1) 0%,rgba(7,24,43,1) 24%,rgba(7,24,43,.78) 44%,rgba(7,24,43,.34) 62%,rgba(7,24,43,.08) 80%,rgba(7,24,43,0) 100%)}
+@media (max-width:760px){
+  .home-banner:nth-child(3) .hb-img{background-size:cover;background-position:46% 18%;-webkit-mask-image:none;mask-image:none}
+}
+
+
+/* Mobile: hero Full Episodes maior; texto dos banners no canto inferior esquerdo (PC intacto) */
+@media (max-width:760px){
+  .hero{min-height:78svh}
+  .hero-in{padding:0 20px 28px}
+  .home-banner{aspect-ratio:4/3.55}
+  .home-banner::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:linear-gradient(12deg,rgba(3,10,16,.72) 0%,rgba(3,10,16,.38) 38%,rgba(3,10,16,0) 68%)}
+  .hb-body{position:relative;z-index:2;justify-content:flex-end;align-items:flex-start;
+    max-width:90%;height:100%;box-sizing:border-box;padding:20px 20px 22px;gap:8px}
+  .hb-text{max-width:34ch}
+  .hb-go{align-self:flex-start;display:inline-flex;align-items:center;justify-content:center;
+    text-align:center;box-sizing:border-box}
+}
+
+/* Presenters banner: fade contínuo, sem borda vertical da imagem (PC e mobile) */
+.home-banner:nth-child(3) .hb-img{
+  background-size:auto 135%;
+  background-position:100% 15%;
+  background-repeat:no-repeat;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 37%,rgba(0,0,0,.35) 50%,rgba(0,0,0,.75) 60%,#000 70%,#000 100%);
+  mask-image:linear-gradient(90deg,transparent 0%,transparent 37%,rgba(0,0,0,.35) 50%,rgba(0,0,0,.75) 60%,#000 70%,#000 100%);
+}
+@media (max-width:760px){
+  .home-banner:nth-child(3) .hb-img{
+    background-size:cover;
+    background-position:46% 18%;
+    background-repeat:no-repeat;
+    -webkit-mask-image:none;
+    mask-image:none;
+  }
+}
+
+/* Presenters banner: leve zoom e imagem mais à direita, fade contínuo */
+.home-banner:nth-child(3) .hb-img{
+  background-size:auto 150%;
+  background-position:116% 12%;
+  background-repeat:no-repeat;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 35%,rgba(0,0,0,.35) 49%,rgba(0,0,0,.75) 60%,#000 70%,#000 100%);
+  mask-image:linear-gradient(90deg,transparent 0%,transparent 35%,rgba(0,0,0,.35) 49%,rgba(0,0,0,.75) 60%,#000 70%,#000 100%);
+}
+@media (max-width:760px){
+  .home-banner:nth-child(3) .hb-img{
+    background-size:auto 112%;
+    background-position:32% 12%;
+    background-repeat:no-repeat;
+    -webkit-mask-image:none;
+    mask-image:none;
+  }
+}
 </style>
 </head>
 <body data-view="home">
