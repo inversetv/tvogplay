@@ -1213,6 +1213,140 @@ body[data-view="presenters"] .nav-back{display:inline-flex}
   .nav-drawer-logo-img{height:28px}
   .nav-close{width:46px;height:46px;flex:0 0 46px}
 }
+
+/* Mobile: drawer sempre acima do backdrop, no topo e rolado; logo do drawer = logo do cabeçalho (PC intacto) */
+@media (max-width:760px){
+  .nav,.nav.scrolled{z-index:120;isolation:isolate;opacity:1;filter:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+  .nav::before{z-index:0}
+  .nav-in{position:relative;z-index:1}
+  .nav-backdrop{z-index:110}
+  body.nav-open .nav,body.nav-open .nav.scrolled{z-index:130;opacity:1;filter:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+  body.nav-open .nav::before,body.nav-open .nav.scrolled::before{opacity:0;visibility:hidden;backdrop-filter:none;-webkit-backdrop-filter:none}
+  .nav-links,body.nav-open .nav-links{z-index:140;opacity:1;filter:none}
+  .nav-links .nav-link,body.nav-open .nav-links .nav-link{opacity:1;filter:none}
+  .brand-logo,.nav-drawer-logo-img{display:block;height:28px;max-height:28px;width:auto;object-fit:contain;transform:none;opacity:1;filter:none}
+}
+
+/* Mobile: fontes/layouts ~7% menores, mais fluidos; drawer fino cinza (PC intacto) */
+@media (max-width:760px){
+  body{font-size:15px;line-height:1.48}
+  .hero{margin:10px 12px 0;border-radius:20px;min-height:62svh}
+  .hero-in{padding:0 20px 26px}
+  .hero-meta{font-size:13px;margin-bottom:8px}
+  .hero h1{font-size:33px}
+  .hero-sub{font-size:15px;line-height:1.48;margin-top:10px}
+  .hero-cta{min-height:48px;padding:12px 23px;font-size:16px;margin-top:17px}
+  .seasons{padding:24px 12px 34px}
+  .seasons h2{font-size:22px;margin-bottom:12px}
+  .wrap{gap:12px}
+  .season-card{aspect-ratio:16/9.4;border-radius:15px}
+  .sc-body{left:16px;right:16px;bottom:14px;gap:7px}
+  .sc-title{font-size:25px}
+  .sc-meta{font-size:13px;margin-top:3px}
+  .sc-go{min-height:42px;padding:10px 16px;font-size:14px}
+  .home-banners{gap:18px;padding:4px 12px 38px}
+  .home-banner{aspect-ratio:4/3.15;border-radius:18px}
+  .hb-body{padding:20px;gap:8px}
+  .hb-title{font-size:27px}
+  .hb-text{font-size:14px;line-height:1.42}
+  .hb-go{padding:11px 18px;font-size:14px}
+  .page-back-row{padding:12px 14px 2px}
+  .page-back{min-height:43px;padding:10px 16px;font-size:14px}
+  .top{padding:16px 14px 4px;gap:9px}
+  .logo{width:138px}
+  .top h1{font-size:31px}
+  .top-ep{font-size:15px}
+  .layout{padding:10px 12px 38px;gap:18px}
+  .lower{padding:16px 2px 6px}
+  .lower h2{font-size:22px}
+  .now-syn{font-size:14.5px;line-height:1.52}
+  .hint{font-size:13px;line-height:1.48}
+  .btn{min-height:47px;padding:0 18px;font-size:15px}
+  .joyn-tabs{gap:26px;margin:16px 0 12px}
+  .joyn-tabs button,.joyn-tabs span{font-size:16px;padding-bottom:11px}
+  .joyn-season-btn{font-size:17px;min-height:45px;padding:9px 2px}
+  .joyn-season-menu button{padding:14px 13px;font-size:16px}
+  .list{gap:11px;padding-bottom:12px}
+  .ep{border-radius:13px;padding:13px}
+  .ep-title{font-size:14.5px}
+  .clips-grid{gap:18px 11px}
+  .clip-title{font-size:13.5px}
+  .clip-meta{font-size:12.5px}
+  .clip-play{width:43px;height:43px}
+  .tab-details h3{font-size:23px}
+  .tab-details p{font-size:15px;line-height:1.56}
+  .details-list dt{font-size:12.5px}
+  .details-list dd{font-size:14.5px}
+  .info-view{padding:14px 12px 38px}
+  .info-head h1{font-size:30px}
+  .info-sub{font-size:15px;margin:7px 0 19px}
+  .info-grid{gap:12px}
+  .info-card{border-radius:16px}
+  .info-card>*{margin-left:16px;margin-right:16px}
+  .coach-list li,#view-presenters .coach-list li{font-size:16px}
+  .winner-name{font-size:23px}
+  .winner-hero{border-radius:16px;margin-bottom:18px}
+  .winner-hero-text{padding:50px 18px 18px}
+  .winner-hero-text h1{font-size:30px}
+  .winner-fact{font-size:15px}
+  .fact-grid{gap:9px}
+  .fact{padding:13px}
+  .fact strong{font-size:15px}
+  .traj{margin:14px 16px 16px}
+  .traj-row{min-height:60px}
+  .traj-thumb,.traj-page .traj-thumb{flex-basis:96px}
+  .traj-title{font-size:14px}
+  .traj-page .traj-title{font-size:14.5px}
+  .coach-who,.coach-season-info{margin-left:16px;margin-right:16px;font-size:14.5px}
+  .hosts-sec{margin:23px 0 11px;font-size:22px}
+  .hosts-all{margin-top:23px}
+  .hosts-hero{border-radius:16px;margin-bottom:18px}
+  .hosts-hero-text{padding:50px 18px 18px}
+  .hosts-hero-text h1{font-size:30px}
+  .hosts-hero-text p{font-size:14px}
+  .host-card .winner-name,.host-card .coach-season-info{margin-left:16px;margin-right:16px}
+  .host-season .coach-list{margin:0 16px}
+  .foot{padding-top:21px}
+  .foot-text{font-size:12.5px}
+  .lang-current{min-height:48px;font-size:16px}
+  .lang-menu button{padding:16px 18px;font-size:17px}
+  /* Drawer: não selecionados finos e cinza, como no PC; selecionado mantém */
+  .nav-links .nav-link{min-height:50px;padding:11px 14px;font-size:16px;font-weight:300;color:#aebac2}
+  .nav-links .nav-link:hover{color:#fff;font-weight:300}
+  .nav-links .nav-link[aria-current="page"]{color:#1fb6a6;font-weight:600;background:rgba(31,182,166,.18)}
+}
+@media (max-width:400px){
+  .hero h1{font-size:30px}
+  .hb-title{font-size:24px}
+  .nav-links .nav-link{min-height:49px;font-size:16px}
+}
+
+/* Animação dos seletores: Seasons e idioma */
+.joyn-season-btn svg,.lang-caret{transition:transform .28s cubic-bezier(.22,1,.36,1)}
+.lang-caret{display:inline-block}
+.lang-current[aria-expanded="true"] .lang-caret{transform:rotate(180deg)}
+.joyn-season-menu{transform-origin:top left}
+.lang-menu{transform-origin:bottom center}
+.joyn-season-menu:not([hidden]){animation:selector-in-down .24s cubic-bezier(.22,1,.36,1) both}
+.lang-menu:not([hidden]){animation:selector-in-up .24s cubic-bezier(.22,1,.36,1) both}
+.joyn-season-menu.closing{animation:selector-out-down .16s ease-in both;pointer-events:none}
+.lang-menu.closing{animation:selector-out-up .16s ease-in both;pointer-events:none}
+@keyframes selector-in-down{from{opacity:0;transform:translateY(-8px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes selector-out-down{from{opacity:1;transform:translateY(0) scale(1)}to{opacity:0;transform:translateY(-6px) scale(.98)}}
+@keyframes selector-in-up{from{opacity:0;transform:translate(-50%,8px) scale(.97)}to{opacity:1;transform:translate(-50%,0) scale(1)}}
+@keyframes selector-out-up{from{opacity:1;transform:translate(-50%,0) scale(1)}to{opacity:0;transform:translate(-50%,6px) scale(.98)}}
+.joyn-season-menu button,.lang-menu button{transition:background-color .18s ease,color .18s ease,transform .18s ease}
+.joyn-season-menu:not([hidden]) button,.lang-menu:not([hidden]) button{animation:selector-item-in .26s cubic-bezier(.22,1,.36,1) backwards}
+.joyn-season-menu button:nth-child(2),.lang-menu button:nth-child(2){animation-delay:.035s}
+.joyn-season-menu button:nth-child(3),.lang-menu button:nth-child(3){animation-delay:.07s}
+.joyn-season-menu button:nth-child(4),.lang-menu button:nth-child(4){animation-delay:.105s}
+@keyframes selector-item-in{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.joyn-season-menu button:hover,.lang-menu button:hover{transform:translateX(3px)}
+.joyn-season-menu button:active,.lang-menu button:active{transform:translateX(3px) scale(.99)}
+@media (prefers-reduced-motion:reduce){
+  .joyn-season-btn svg,.lang-caret,.joyn-season-menu,.lang-menu,.joyn-season-menu button,.lang-menu button{animation:none!important;transition:none!important}
+  .joyn-season-menu button:hover,.lang-menu button:hover,.joyn-season-menu button:active,.lang-menu button:active{transform:none}
+}
 </style>
 </head>
 <body data-view="home">
@@ -2041,19 +2175,33 @@ var EP_IMAGES = {
   var langBtn = document.querySelector('.lang-current');
   var langMenu = document.querySelector('.lang-menu');
   if (langBtn && langMenu) {
+    var closeLangMenu = function () {
+      langBtn.setAttribute('aria-expanded', 'false');
+      if (langMenu.hidden || langMenu.classList.contains('closing')) return;
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { langMenu.hidden = true; return; }
+      langMenu.classList.add('closing');
+      langMenu._closeTimer = setTimeout(function () {
+        langMenu.hidden = true;
+        langMenu.classList.remove('closing');
+      }, 160);
+    };
     langBtn.addEventListener('click', function () {
-      var open = langMenu.hidden;
-      langMenu.hidden = !open;
-      langBtn.setAttribute('aria-expanded', String(open));
+      var open = langMenu.hidden || langMenu.classList.contains('closing');
+      if (open) {
+        clearTimeout(langMenu._closeTimer);
+        langMenu.classList.remove('closing');
+        langMenu.hidden = false;
+        langBtn.setAttribute('aria-expanded', 'true');
+      } else closeLangMenu();
     });
     langMenu.querySelectorAll('button').forEach(function (b) {
       b.addEventListener('click', function () {
-        langMenu.hidden = true;
+        closeLangMenu();
         applyLang(b.getAttribute('data-lang'));
       });
     });
     document.addEventListener('click', function (e) {
-      if (!e.target.closest('.lang-select')) langMenu.hidden = true;
+      if (!e.target.closest('.lang-select')) closeLangMenu();
     });
   }
   var savedLang = 'en';
@@ -2084,16 +2232,32 @@ var EP_IMAGES = {
     if (seasonBtn && menu) {
       seasonBtn.addEventListener('click', function (e) {
         e.stopPropagation();
-        var open = menu.hidden;
-        document.querySelectorAll('.joyn-season-menu').forEach(function (m) { m.hidden = true; });
-        document.querySelectorAll('.joyn-season-btn').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
-        menu.hidden = !open;
-        seasonBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        var open = menu.hidden || menu.classList.contains('closing');
+        document.querySelectorAll('.joyn-season-menu').forEach(function (m) { if (m !== menu) closeSeasonMenu(m); });
+        document.querySelectorAll('.joyn-season-btn').forEach(function (b) { if (b !== seasonBtn) b.setAttribute('aria-expanded', 'false'); });
+        if (open) {
+          clearTimeout(menu._closeTimer);
+          menu.classList.remove('closing');
+          menu.hidden = false;
+          seasonBtn.setAttribute('aria-expanded', 'true');
+        } else {
+          closeSeasonMenu(menu);
+          seasonBtn.setAttribute('aria-expanded', 'false');
+        }
       });
     }
   });
+  function closeSeasonMenu(menu) {
+    if (!menu || menu.hidden || menu.classList.contains('closing')) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { menu.hidden = true; return; }
+    menu.classList.add('closing');
+    menu._closeTimer = setTimeout(function () {
+      menu.hidden = true;
+      menu.classList.remove('closing');
+    }, 160);
+  }
   document.addEventListener('click', function () {
-    document.querySelectorAll('.joyn-season-menu').forEach(function (m) { m.hidden = true; });
+    document.querySelectorAll('.joyn-season-menu').forEach(function (m) { closeSeasonMenu(m); });
     document.querySelectorAll('.joyn-season-btn').forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
   });
 
